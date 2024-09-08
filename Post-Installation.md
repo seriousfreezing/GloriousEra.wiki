@@ -13,3 +13,11 @@ If you want to remove structures, mobs and blocks that were added after the beta
 - [Nostalgia Items](https://modrinth.com/mod/nostalgia-items) - Reverts many recipes to the way they were before in the Beta versions.
 
 _The old recipes for enchanted golden apples and beds are already in the modpack._
+
+# **🧠💾512mb of RAM usage!**
+[This guide](https://github.com/embeddedt/ModernFix/wiki/Ultra%E2%80%90Low-Memory-Footprint) is for anyone who wants the same or better ram usage as the old versions of Minecraft, or has a very old and weak computer.
+
+_Please upgrade if you have less than 1gb. 💀_
+
+**Warning: If you try this guide, keep in mind that you will have to reduce the render distance to 4 or less.**
+
