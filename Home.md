@@ -1,5 +1,9 @@
-Glorious Era is an extremely lightweight and optimized modpack focused on bringing the experience as close as possible to the beta versions of Minecraft Java Edition! The idea is always to bring the closest experience without having to remove features from the current versions of Minecraft - this is explained further in this article.
+### Welcome to the wiki of my Glorious Era modpack, which focuses on bringing the experience of the Beta versions closer to the current versions. 
 
-I strongly recommend that you first read the [Modrinth](https://modrinth.com/modpack/glorious-era) page, where you'll find more information.
+Use the sidebar to navigate the other tabs of the wiki!
 
-Please use the sidebar to navigate.
+***
+
+**Links:**
+- [Download](https://modrinth.com/modpack/glorious-era)
+- [Source Code](https://github.com/seriousfreezing/GloriousEra)
