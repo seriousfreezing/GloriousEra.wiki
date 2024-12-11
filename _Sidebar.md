@@ -1,4 +1,6 @@
 - [Home](https://github.com/seriousfreezing/GloriousEra/wiki)
+- [Forks](https://github.com/seriousfreezing/GloriousEra/wiki/Forks)
+  - [⚠️ Requirements](https://github.com/seriousfreezing/GloriousEra/wiki/Forks#%EF%B8%8F-requirements)
 - [Post Installation](https://github.com/seriousfreezing/GloriousEra/wiki/Post-Installation)
   - [👎I don't like new features](https://github.com/seriousfreezing/GloriousEra/wiki/Post-Installation#i-dont-like-new-features)
   - [🚀 Increased FPS](https://github.com/seriousfreezing/GloriousEra/wiki/Post-Installation#-increased-fps)
