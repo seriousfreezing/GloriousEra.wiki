@@ -2,7 +2,7 @@
 If you want to remove structures, mobs and blocks that were added after the beta versions, I recommend installing these mods:
 - [No Modern Mobs](https://modrinth.com/mod/no-modern-mobs) - Removes the spawn of mobs from current versions;
 - [No More Structures: Full](https://modrinth.com/mod/no-more-structures-full) - Complements the previous mod by removing the new structures;
-- [Nostalgia Features: Beta](https://modrinth.com/mod/nostalgia-features-beta) - Removes several features from post-beta versions;
+- [Nostalgia Features: Beta](https://modrinth.com/mod/nostalgia-features-beta) - Removes several features from post-beta versions.
 
 # 🚀 Increased FPS
 This section is dedicated to players who want more performance. In my tests, the average FPS was increased by 37%.
