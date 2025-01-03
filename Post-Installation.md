@@ -4,11 +4,10 @@ If you want to remove structures, mobs and blocks that were added after the beta
 - [No More Structures: Full](https://modrinth.com/mod/no-more-structures-full) - Complements the previous mod by removing the new structures;
 - [Nostalgia Features: Beta](https://modrinth.com/mod/nostalgia-features-beta) - Removes several features from post-beta versions.
 
-# 🚀 Increased FPS
+# **🚀 Increased FPS**
 This section is dedicated to players who want more performance. In my tests, the average FPS was increased by 37%.
 
-To get these improvements add the mod [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) and [Very Many Players](https://modrinth.com/mod/vmp-fabric). 
-- Both will already be preconfigured, thanks to the Simply Optimized;
+To get these improvements add the mod [```Concurrent Chunk Management Engine```](https://modrinth.com/mod/c2me-fabric) and [```Very Many Players```](https://modrinth.com/mod/vmp-fabric). 
 - I won't add it to the modpack because it's incompatible with some mods and unstable in some scenarios.
 
 **Don't know how to add a mod?**
